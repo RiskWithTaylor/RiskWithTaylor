@@ -1,11 +1,12 @@
-# Taylor N. Wilkerson
+# Taylor N. Wilkerson,
 
 ## Data Analytics Professional | Data Engineering | AI & Machine Learning
 
 🎓 **B.S. in Information Technology Management** — Western Governors University, 2025  
 🎓 **M.S. in Data Analytics, Data Engineering Concentration** — Western Governors University, 2026  
 🧠 **Preparing For Another Degree**
-💼 **Data Analytics & Reporting Analyst**
+
+💼**Data Analytics & Reporting Analyst**
 
 ---
 
