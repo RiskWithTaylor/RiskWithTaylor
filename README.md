@@ -4,7 +4,7 @@
 
 🎓 **B.S. in Information Technology Management** — Western Governors University, 2025  
 🎓 **M.S. in Data Analytics, Data Engineering Concentration** — Western Governors University, 2026  
-🧠 **Preparing for B.S in AI Engineering at Western Governors University**  
+🧠 **Preparing For Another Degree**
 💼 **Data Analytics & Reporting Analyst**
 
 ---
