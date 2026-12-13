@@ -1,4 +1,4 @@
-# Taylor N. Wilkerson,
+# Taylor N. Wilkerson, M.S
 
 ## Data Analytics Professional | Data Engineering | AI & Machine Learning
 
