@@ -62,24 +62,31 @@ I build data-driven solutions spanning analytics, engineering, and machine learn
 </td>
 <td width="50%" valign="top">
 <h3>🧠 Georgia Health Outcomes Analysis</h3>
-<b>Public health · Predictive modeling</b>
-<p>Graduate capstone examining county-level health outcomes using CDC PLACES and USDA ERS data, regression, and random forest modeling.</p>
+<b>WGU M.S. Data Analytics Capstone · Predictive modeling</b>
+<p>Graduate capstone at Western Governors University examining county-level health outcomes using CDC PLACES and USDA ERS data, regression, and random forest modeling.</p>
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<h3>📈 Sentinel-Alpha Lite</h3>
+<b>Machine learning · Finance · Quantitative analytics</b>
+<p>Machine-learning finance project focused on applying ML to financial data.</p>
+</td>
 <td width="50%" valign="top">
 <h3>☁️ STEDI Data Engineering Pipeline</h3>
 <b>ETL · Cloud · Data transformation</b>
 <p>Cloud-based data engineering coursework focused on preparing and validating data for downstream analytics.</p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <h3>🔬 Healthcare Disparities Dashboard</h3>
 <b>Healthcare · Visualization · Analytics</b>
 <p>Explores differences in healthcare access and population health outcomes.</p>
 </td>
+<td valign="top"><h3>✈️ Airline Delay MLflow Pipeline</h3><p>Machine-learning workflow with experiment tracking and model evaluation.</p></td>
 </tr>
 <tr>
-<td valign="top"><h3>✈️ Airline Delay MLflow Pipeline</h3><p>Machine-learning workflow with experiment tracking and model evaluation.</p></td>
 <td valign="top"><h3>📊 Cerebral AVM Outcomes Research</h3><p>Independent healthcare analytics project exploring treatment decisions and outcomes.</p></td>
 </tr>
 </table>
