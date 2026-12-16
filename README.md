@@ -110,10 +110,10 @@ I build data-driven solutions spanning analytics, engineering, and machine learn
 ## 📈 GitHub activity
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=RiskWithTaylor&include_all_commits=true&count_private=true&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ff6b91&text_color=c9d1d9&icon_color=ff6b91" alt="GitHub activity statistics"/>
+<img src="https://github-readme-stats.vercel.app/api?username=RiskWithTaylor&include_all_commits=true&count_private=true&hide=contribs&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ff6b91&text_color=c9d1d9&icon_color=ff6b91" alt="GitHub activity statistics"/>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RiskWithTaylor&layout=compact&hide_border=true&bg_color=0d1117&title_color=ff6b91&text_color=c9d1d9" alt="Public repository languages"/>
 <br/>
-<img src="https://streak-stats.demolab.com?user=RiskWithTaylor&amp;theme=dark&amp;hide_border=true&amp;background=0D1117&amp;ring=FF6B91&amp;fire=FF6B91&amp;currStreakLabel=FF6B91" alt="GitHub contribution streak"/>
+<p><a href="https://github.com/RiskWithTaylor#contribution-activity">View my live GitHub contribution history →</a></p>
 </div>
 
 ## 🎯 Currently building
