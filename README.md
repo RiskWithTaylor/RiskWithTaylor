@@ -55,39 +55,55 @@ I build data-driven solutions spanning analytics, engineering, and machine learn
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3>🛒 <a href="https://github.com/RiskWithTaylor/retail-demand-forecasting">Retail Demand Forecasting</a></h3>
+<h3><a href="https://github.com/RiskWithTaylor/retail-demand-forecasting">🛒 Retail Demand Forecasting</a></h3>
 <b>Python · SQLite · ETL · CI</b>
 <p>Validates synthetic daily sales, forecasts units by store and SKU, and evaluates a seasonal-naive baseline on a chronological holdout. Automated tests and CSV export via GitHub Actions.</p>
 <a href="https://github.com/RiskWithTaylor/retail-demand-forecasting">VIEW REPOSITORY →</a>
 </td>
 <td width="50%" valign="top">
-<h3>🧠 Georgia Health Outcomes Analysis</h3>
-<b>WGU M.S. Data Analytics Capstone · Predictive modeling</b>
-<p>Graduate capstone at Western Governors University examining county-level health outcomes using CDC PLACES and USDA ERS data, regression, and random forest modeling.</p>
+<h3><a href="https://github.com/RiskWithTaylor/WGU_M.S_Data_Analysis_Capstone">🧠 Georgia County Obesity Risk Analysis</a></h3>
+<b>WGU M.S. Data Analytics Capstone · Python · Predictive modeling</b>
+<p>Combines CDC PLACES and USDA ERS data to analyze county-level obesity risk. Multiple linear regression achieved R² = 0.79.</p>
+<a href="https://github.com/RiskWithTaylor/WGU_M.S_Data_Analysis_Capstone">VIEW REPOSITORY →</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3>📈 Sentinel-Alpha Lite</h3>
-<b>Machine learning · Finance · Quantitative analytics</b>
-<p>Machine-learning finance project focused on applying ML to financial data.</p>
+<h3><a href="https://github.com/RiskWithTaylor/SentinelAlpha-Lite-A-Machine-Learning-Portfolio-Risk-Analysis-System">📈 SentinelAlpha Lite</a></h3>
+<b>Python · Financial ML · Portfolio risk</b>
+<p>Portfolio risk-analysis prototype exploring asset risk-regime classification and diversification, with a reusable Value at Risk engine and expected shortfall calculations.</p>
+<a href="https://github.com/RiskWithTaylor/SentinelAlpha-Lite-A-Machine-Learning-Portfolio-Risk-Analysis-System">VIEW REPOSITORY →</a>
 </td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/RiskWithTaylor/nba2k-ratings-lab">🏀 NBA2K Ratings Lab</a></h3>
+<b>Python · Pandas · Matplotlib</b>
+<p>Explores NBA2K-style player attributes, team and position filters, custom rating formulas, and player comparison charts.</p>
+<a href="https://github.com/RiskWithTaylor/nba2k-ratings-lab">VIEW REPOSITORY →</a>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <h3>☁️ STEDI Data Engineering Pipeline</h3>
 <b>ETL · Cloud · Data transformation</b>
 <p>Cloud-based data engineering coursework focused on preparing and validating data for downstream analytics.</p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <h3>🔬 Healthcare Disparities Dashboard</h3>
 <b>Healthcare · Visualization · Analytics</b>
 <p>Explores differences in healthcare access and population health outcomes.</p>
 </td>
-<td valign="top"><h3>✈️ Airline Delay MLflow Pipeline</h3><p>Machine-learning workflow with experiment tracking and model evaluation.</p></td>
 </tr>
 <tr>
-<td valign="top"><h3>📊 Cerebral AVM Outcomes Research</h3><p>Independent healthcare analytics project exploring treatment decisions and outcomes.</p></td>
+<td width="50%" valign="top">
+<h3>✈️ Airline Delay MLflow Pipeline</h3>
+<b>Machine learning · MLOps</b>
+<p>Machine-learning workflow with experiment tracking and model evaluation.</p>
+</td>
+<td width="50%" valign="top">
+<h3>📊 Cerebral AVM Outcomes Research</h3>
+<b>Healthcare analytics · Research</b>
+<p>Independent healthcare analytics project exploring treatment decisions and outcomes.</p>
+</td>
 </tr>
 </table>
 
